@@ -1,0 +1,104 @@
+* {
+  box-sizing: border-box;
+  font-family: "Times New Roman", serif;
+}
+
+body {
+  margin: 0;
+  background: #eef6ee;
+}
+
+/* HEADER */
+header {
+  background: #2f6b2f;
+  color: white;
+  padding: 50px;
+  text-align: center;
+}
+
+header input {
+  margin-top: 10px;
+  padding: 10px;
+  width: 40%;
+  border-radius: 5px;
+  border: none;
+}
+
+/* LAYOUT */
+section {
+  display: flex;
+}
+
+nav {
+  flex: 1;
+  background: #dfeee0;
+  padding: 15px;
+}
+
+nav ul {
+  list-style: none;
+  padding: 0;
+}
+
+nav li {
+  padding: 15px;
+  margin-bottom: 5px;
+  background: #4f8f4f;
+  color: white;
+  cursor: pointer;
+  border-radius: 5px;
+  transition: 0.3s;
+}
+
+nav li:hover {
+  background: #2f6b2f;
+}
+
+article {
+  flex: 3;
+  padding: 35px;
+  background: white;
+  animation: fadeIn 0.5s ease-in;
+}
+
+/* PLANT IMAGE */
+.plant-img {
+  width: 250px;
+  border-radius: 10px;
+  margin: 15px 0;
+}
+
+/* CATEGORY BADGE */
+.badge {
+  display: inline-block;
+  padding: 5px 10px;
+  background: #2f6b2f;
+  color: white;
+  border-radius: 50px;
+  margin-bottom: 50px;
+}
+
+/* FOOTER */
+footer {
+  background: #2f6b2f;
+  color: white;
+  text-align: center;
+  padding: 25px;
+}
+
+/* ANIMATION */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+/* RESPONSIVE */
+@media (max-width: 600px) {
+  section {
+    flex-direction: column;
+  }
+
+  header input {
+    width: 100%;
+  }
+}
